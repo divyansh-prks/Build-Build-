@@ -1,0 +1,79 @@
+{
+  "projectsFolder": "Projects",
+  "defaultView": "table",
+  "ganttGranularity": "week",
+  "ganttWeekLabel": "weekNumber",
+  "statuses": [
+    {
+      "id": "todo",
+      "label": "To Do",
+      "color": "#8a94a0",
+      "icon": "",
+      "complete": false
+    },
+    {
+      "id": "in-progress",
+      "label": "figuring out / BlackBox/ notsure",
+      "color": "#8b72be",
+      "icon": "",
+      "complete": false
+    },
+    {
+      "id": "blocked",
+      "label": "Doing",
+      "color": "#c47070",
+      "icon": "",
+      "complete": false
+    },
+    {
+      "id": "review",
+      "label": "Done ",
+      "color": "#b8a06b",
+      "icon": "",
+      "complete": false
+    },
+    {
+      "id": "done",
+      "label": "blocked/ plan changed / cancelled",
+      "color": "#79b58d",
+      "icon": "",
+      "complete": true
+    }
+  ],
+  "priorities": [
+    {
+      "id": "critical",
+      "label": "Critical",
+      "color": "#c47070",
+      "icon": ""
+    },
+    {
+      "id": "high",
+      "label": "High",
+      "color": "#b8a06b",
+      "icon": ""
+    },
+    {
+      "id": "medium",
+      "label": "Medium",
+      "color": "#8a94a0",
+      "icon": ""
+    },
+    {
+      "id": "low",
+      "label": "Low",
+      "color": "#79b58d",
+      "icon": ""
+    }
+  ],
+  "globalTeamMembers": [],
+  "kanbanShowSubtasks": false,
+  "kanbanShowDescriptionPreview": false,
+  "showTagColors": true,
+  "notificationsEnabled": true,
+  "notificationLeadDays": 2,
+  "autoSchedule": true,
+  "saveTaskOnClose": true,
+  "projectFilters": {},
+  "collapsedTasks": {}
+}

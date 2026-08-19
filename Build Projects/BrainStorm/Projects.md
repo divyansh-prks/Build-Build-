@@ -1,0 +1,26 @@
+---
+
+excalidraw-plugin: parsed
+tags: [excalidraw]
+
+---
+==⚠  Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document. ⚠== You can decompress Drawing data with the command palette: 'Decompress current Excalidraw file'. For more info check in plugin settings under 'Saving'
+
+
+# Excalidraw Data
+
+## Text Elements
+%%
+## Drawing
+```compressed-json
+N4KAkARALgngDgUwgLgAQQQDwMYEMA2AlgCYBOuA7hADTgQBuCpAzoQPYB2KqATLZMzYBXUtiRoIACyhQ4zZAHoFAc0JRJQgEYA6bGwC2CgF7N6hbEcK4OCtptbErHALRY8RMpWdx8Q1TdIEfARcZgRmBShcZQUebR4ANm0AFho6IIR9BA4oZm4AbQBdfghcODgAZSiocVRQMEh1TNqIYlxSAGs0hoZCBAoAIVxsDuVSYQ5iAGE2fDZSbggAYgAz
+
+NfXuyGwRQJyASRr9KvGOhBm5hYklgEYEW9vNiG3SXagDzKGRsYnp2fnFqDkDjMODtbJQR7PV7vfQAMUI+HwVRgwUWgg8kJ24JhxzYpwA6iR1ABpBAwRZZRxCfSYl7Yw6404ANXaVk0CLU5IkemBURytOhDMBeIQyNREnRJAF9MyACVhMpJBxwnk0Nd+FssftDgB5UHYTnca4ABmNGqeWreh1hnCgsNw+gRXNQAFZzVCZXDbRVCEZajwzeBNXTtZk
+
+ACpYKAAQSIyi4EmCKwh7stOKipGjLzYFEkIWI3A4QkRKZDVsyAFFJlGszm84t2uMqCXBZlq42w/AWuMhJNpaG4eQsvLxahC8WgxBmNhxoiABrcF0ugDs2gAzMaeABOa5L5IADmNyQSe735qnM/wAE1uIlV9olwlNw/kkuXcl3zxkuajGwDNx6j09AEEItTXEGAC+zaevKPbEMqzCqug3a9uaYwkD6fo3oGPRocQVQIHAC6oaQJAALJsMQCCVrgmj
+
+BPmaArAQYTESQ5z/GgAGQAMsz0UhyiaLgAAUPA7tQvCieJS5ica2gugAlJskCyggyhFu0iykPxQk8OuYk6WavC6agMnyRAEFQTkjIIHqUDsMCBZFvg5orIOCDKZMTCEBwyj/kGkDZDRdHcICIEalsRCEWgIUIGFEAcA6tTRbFwhQEQyrBaQoV+RA+jtKcpAAHIJRlWUNJAuWdEw1G0QgvHReZE52AAVgg2C5BU8VwORlHVUFDFMTFE7DLZjBhr++
+
+C+WV0CdmiGRtXZikWswUAGB2iAOeOU1zCMtXcIx+DMdlLkGBUc22Zwe0DbF+ChNG82jeNG34A1PSOMwgVnLakakdkQiXQdg09OykxecoAAKgQrEw2RiIsAU1fm5qEMwAxeY43m9btUWZYDkDI6RJBwGwXlQB1ZRwKDmN1Tj5qaGwmCncE82cN1LQ8lEXlmWAkF0CsCLhP+4EgOBQA===
+```
+%%
